@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Designer Portfolio - Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6366F1", // indigo-500
+                        "background-light": "#F8FAFC", // slate-50
+                        "background-dark": "#0B1120", // Custom dark blue/slate color
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem", // 12px
+                    },
+                },
+            },
+        };
+    </script>
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark')
+        } else {
+            document.documentElement.classList.remove('dark')
+        }
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        }
+    </script>
+<style>
+        .gradient-background {
+            background: linear-gradient(135deg, #FDBA74, #A5B4FC, #5EEAD4);
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="flex flex-col min-h-screen">
+<div class="flex-grow">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<header class="py-6">
+<nav class="flex justify-between items-center relative">
+<div class="flex items-center gap-2">
+<span class="material-icons text-primary text-3xl">widgets</span>
+<span class="font-bold text-xl text-slate-900 dark:text-white">KOYL</span>
+</div>
+<div class="hidden md:flex absolute left-1/2 -translate-x-1/2">
+<ul class="flex items-center gap-8 font-medium text-slate-600 dark:text-slate-300">
+<li><a class="text-primary font-semibold bg-primary/10 px-4 py-2 rounded-full" href="code.html">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="../about_me_page/code.html">About Me</a></li>
+<li><a class="hover:text-primary transition-colors" href="../portfolio_gallery_page/code.html">Portfolio</a></li>
+<li><a class="hover:text-primary transition-colors" href="../blog_page/code.html">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="../contact_page/code.html">Contact</a></li>
+</ul>
+</div>
+<div class="hidden md:flex items-center gap-4">
+<button class="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" onclick="toggleTheme()">
+<span class="material-icons dark:hidden">dark_mode</span>
+<span class="material-icons hidden dark:inline">light_mode</span>
+</button>
+<a class="bg-primary text-white px-5 py-2.5 rounded-lg font-medium hover:bg-indigo-600 transition-colors" href="../contact_page/code.html">Hire Me</a>
+</div>
+<button class="md:hidden p-2 rounded-md text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-icons">menu</span>
+</button>
+</nav>
+</header>
+<main class="mt-12 sm:mt-16">
+<div class="relative rounded-2xl overflow-hidden p-8 sm:p-12 md:p-24 lg:p-32 flex flex-col items-center justify-center text-center text-white gradient-background">
+<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight max-w-2xl">
+                        Creative Vision, Digital Precision
+                    </h1>
+<p class="mt-6 text-lg max-w-xl text-white/90">
+                        A passionate designer dedicated to creating user-friendly interfaces that combine aesthetic appeal with seamless functionality, bringing ideas to life.
+                    </p>
+<div class="mt-10 flex flex-col sm:flex-row items-center gap-4">
+<a class="bg-primary px-8 py-3.5 rounded-lg font-semibold hover:bg-indigo-600 transition-colors w-full sm:w-auto" href="../portfolio_gallery_page/code.html">View Portfolio</a>
+<a class="bg-white text-slate-800 px-8 py-3.5 rounded-lg font-semibold hover:bg-slate-200 transition-colors w-full sm:w-auto" href="../contact_page/code.html">Hire Me</a>
+</div>
+</div>
+</main>
+</div>
+</div>
+<footer class="mt-24 sm:mt-32">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-sm text-slate-500 dark:text-slate-400">
+<p>© 2024 Koyl. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
